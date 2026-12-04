@@ -62,3 +62,4 @@ The housing is designed for various mounting scenarios.
 ### 🌐 Related topic subpages on ms-muc-docs.de
 
 - [🌐 PCB design & assembly on ms-muc-docs.de](https://www.ms-muc-docs.de/elektrotechnik/leiterplatten/bestückung/)
+- [🌐 Fuses and line protection at ms-muc-docs.de](https://www.ms-muc-docs.de/elektrotechnik/elektrik/leitungen/sicherungen-und-leitungsschutz)

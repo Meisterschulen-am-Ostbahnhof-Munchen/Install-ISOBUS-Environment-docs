@@ -150,3 +150,4 @@ Multiplexer
 - [🌐 Gesamtwiderstand in Reihen- & Parallelschaltung auf ms-muc-docs.de](https://www.ms-muc-docs.de/elektrotechnik/elektrik/widerstand/widerstand-theorie/gesamtwiderstand-reihen-parallelschaltung/)
 - [🌐 Belasteter & Unbelasteter Spannungsteiler auf ms-muc-docs.de](https://www.ms-muc-docs.de/elektrotechnik/elektrik/widerstand/widerstand-theorie/spannungsteiler/)
 - [🌐 Bipolartransistor Grundlagen auf ms-muc-docs.de](https://www.ms-muc-docs.de/elektrotechnik/elektronik-i/bipolartransistor/bipolarer-transistor/)
+- [🌐 Sensoren: PNP/NPN, Öffner/Schließer, Drehzahlsensoren, Analogsignale auf ms-muc-docs.de](https://www.ms-muc-docs.de/automatisierung/sensoren)
