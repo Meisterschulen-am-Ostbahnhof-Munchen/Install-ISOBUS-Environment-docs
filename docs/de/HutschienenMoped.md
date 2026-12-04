@@ -63,3 +63,4 @@ Das Gehäuse ist für verschiedene Montageszenarien ausgelegt.
 ### 🌐 Passende Themen-Unterseiten auf ms-muc-docs.de
 
 - [🌐 Leiterplatten-Entwurf & Bestückung auf ms-muc-docs.de](https://www.ms-muc-docs.de/elektrotechnik/leiterplatten/bestückung/)
+- [🌐 Sicherungen und Leitungsschutz auf ms-muc-docs.de](https://www.ms-muc-docs.de/elektrotechnik/elektrik/leitungen/sicherungen-und-leitungsschutz)
